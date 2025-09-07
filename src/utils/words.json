@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "word": "abandon",
+    "phonetic": "/əˈbændən/",
+    "meaning": "放弃，抛弃",
+    "example": "He had to abandon his car in the snow.",
+    "translation": "他不得不把车丢弃在雪地里。"
+  },
+  {
+    "id": 2,
+    "word": "ability",
+    "phonetic": "/əˈbɪləti/",
+    "meaning": "能力，才能",
+    "example": "She has the ability to speak three languages.",
+    "translation": "她有说三种语言的能力。"
+  },
+  {
+    "id": 3,
+    "word": "absolute",
+    "phonetic": "/ˈæbsəluːt/",
+    "meaning": "绝对的，完全的",
+    "example": "There was absolute silence in the room.",
+    "translation": "房间里绝对安静。"
+  },
+  {
+    "id": 4,
+    "word": "accept",
+    "phonetic": "/əkˈsept/",
+    "meaning": "接受，承认",
+    "example": "I accept your invitation to the party.",
+    "translation": "我接受你的聚会邀请。"
+  },
+  {
+    "id": 5,
+    "word": "access",
+    "phonetic": "/ˈækses/",
+    "meaning": "通道，接触的机会",
+    "example": "Students have access to the library 24 hours a day.",
+    "translation": "学生可以24小时使用图书馆。"
+  },
+  {
+    "id": 6,
+    "word": "accident",
+    "phonetic": "/ˈæksɪdənt/",
+    "meaning": "事故，意外事件",
+    "example": "There was a serious accident on the highway.",
+    "translation": "高速公路上发生了一起严重事故。"
+  },
+  {
+    "id": 7,
+    "word": "account",
+    "phonetic": "/əˈkaʊnt/",
+    "meaning": "账户，叙述",
+    "example": "She gave us a detailed account of what happened.",
+    "translation": "她详细地向我们叙述了所发生的事情。"
+  },
+  {
+    "id": 8,
+    "word": "achieve",
+    "phonetic": "/əˈtʃiːv/",
+    "meaning": "实现，达到",
+    "example": "She worked hard to achieve her goals.",
+    "translation": "她努力工作来实现自己的目标。"
+  },
+  {
+    "id": 9,
+    "word": "action",
+    "phonetic": "/ˈækʃən/",
+    "meaning": "行动，行为",
+    "example": "We need to take immediate action.",
+    "translation": "我们需要立即采取行动。"
+  },
+  {
+    "id": 10,
+    "word": "active",
+    "phonetic": "/ˈæktɪv/",
+    "meaning": "积极的，活跃的",
+    "example": "She leads an active lifestyle.",
+    "translation": "她过着积极的生活方式。"
+  },
+  {
+    "id": 11,
+    "word": "address",
+    "phonetic": "/əˈdres/",
+    "meaning": "地址，演说",
+    "example": "Please write your address on the envelope.",
+    "translation": "请在信封上写下你的地址。"
+  },
+  {
+    "id": 12,
+    "word": "admit",
+    "phonetic": "/ədˈmɪt/",
+    "meaning": "承认，准许进入",
+    "example": "I must admit that I was wrong.",
+    "translation": "我必须承认我错了。"
+  },
+  {
+    "id": 13,
+    "word": "advance",
+    "phonetic": "/ədˈvɑːns/",
+    "meaning": "前进，进步",
+    "example": "Technology continues to advance rapidly.",
+    "translation": "技术继续快速发展。"
+  },
+  {
+    "id": 14,
+    "word": "advantage",
+    "phonetic": "/ədˈvɑːntɪdʒ/",
+    "meaning": "优势，有利条件",
+    "example": "Being tall is an advantage in basketball.",
+    "translation": "身高是篮球运动的优势。"
+  },
+  {
+    "id": 15,
+    "word": "advice",
+    "phonetic": "/ədˈvaɪs/",
+    "meaning": "建议，忠告",
+    "example": "Can you give me some advice on this matter?",
+    "translation": "你能就这件事给我一些建议吗？"
+  },
+  {
+    "id": 16,
+    "word": "affect",
+    "phonetic": "/əˈfekt/",
+    "meaning": "影响，感动",
+    "example": "The rain will affect our picnic plans.",
+    "translation": "下雨会影响我们的野餐计划。"
+  },
+  {
+    "id": 17,
+    "word": "afford",
+    "phonetic": "/əˈfɔːrd/",
+    "meaning": "负担得起，提供",
+    "example": "I can't afford to buy a new car right now.",
+    "translation": "我现在买不起新车。"
+  },
+  {
+    "id": 18,
+    "word": "afraid",
+    "phonetic": "/əˈfreɪd/",
+    "meaning": "害怕的，担心的",
+    "example": "Don't be afraid to ask questions.",
+    "translation": "不要害怕提问题。"
+  },
+  {
+    "id": 19,
+    "word": "against",
+    "phonetic": "/əˈɡenst/",
+    "meaning": "反对，靠着",
+    "example": "He was leaning against the wall.",
+    "translation": "他靠在墙上。"
+  },
+  {
+    "id": 20,
+    "word": "agency",
+    "phonetic": "/ˈeɪdʒənsi/",
+    "meaning": "代理处，机构",
+    "example": "She works for a travel agency.",
+    "translation": "她在一家旅行社工作。"
+  }
+]
